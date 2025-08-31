@@ -15,6 +15,7 @@ function App(){
         <img src="/icons/instagram.png" alt="" className='size-8'/>
         <img src="/icons/facebook.png" alt="" className='size-8'/>
         <img src="/icons/twitter.png" alt="" className='size-8'/>
+        {/* <img src="/icons/github.png" alt="" className='size-8'/> */}
       </div>
     </div>
 
